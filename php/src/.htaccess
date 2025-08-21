@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Rediriger vers index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+# Fix pour le header Authorization
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
