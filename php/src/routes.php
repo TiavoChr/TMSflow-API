@@ -8,6 +8,7 @@ use App\Controllers\UtilisateurController;
 use App\Controllers\CamionController;
 use App\Controllers\ChauffeurController;
 use App\Controllers\LogController;
+use App\Controllers\ChauffeurAuthController;
 
 // Récupération URI et méthode
 $uri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
@@ -20,6 +21,11 @@ $method = $_SERVER['REQUEST_METHOD'];
 // -------------------- AUTH --------------------
 if ($uri === '/login' && $method === 'POST') {
     AuthController::login();
+}
+
+// -------------------- AUTH CHAUFFEUR--------------------
+elseif ($uri === '/chauffeur/login' && $method === 'POST') {
+    ChauffeurAuthController::login();
 }
 
 // -------------------- POSITIONS --------------------

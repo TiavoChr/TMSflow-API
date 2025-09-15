@@ -13,7 +13,7 @@ class PositionController
             header('Content-Type: application/json');
         }
 
-        // 🔐 Protection via JWT
+        // Protection via JWT
         $auth = AuthMiddleware::check();
         if (!$auth) return;
 

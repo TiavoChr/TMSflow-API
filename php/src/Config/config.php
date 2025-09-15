@@ -9,7 +9,7 @@ return [
         'charset' => 'utf8mb4'
     ],
     'jwt' => [
-        'secret' => 'super_secret_key_change_this',
+        'secret' => 'bqiuboehuebvdhubsdohqubsohb',
         'expire' => 3600
     ],
     'app' => [
